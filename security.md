@@ -57,7 +57,7 @@ The formula itself is implemented in a numerically stable way. We factor out com
 
 ### 🔗 Ready to calculate with confidence?
 
-[![Get Toolkit](https://img.shields.io/badge/⚛️_GET_TOOLKIT-4E54C8?style=for-the-badge&logoColor=white)](https://share.google/QdPdUULT4EX8jCIA7)
+[![Get Toolkit](https://img.shields.io/badge/⚛️_GET_TOOLKIT-4E54C8?style=for-the-badge&logoColor=white)](https://share.google/h4zILj1mlfSE4yZvv)
 
 </div>
 
@@ -78,7 +78,7 @@ This tool is already being used in university courses, research labs, and even i
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-8F94FB?style=for-the-badge&logoColor=white)](https://share.google/QdPdUULT4EX8jCIA7)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-8F94FB?style=for-the-badge&logoColor=white)](https://share.google/h4zILj1mlfSE4yZvv)
 
 </div>
 
@@ -131,7 +131,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start calculating today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FFB300?style=for-the-badge&logoColor=black)](https://share.google/QdPdUULT4EX8jCIA7)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FFB300?style=for-the-badge&logoColor=black)](https://share.google/h4zILj1mlfSE4yZvv)
 
 <sub>Crafted with precision and ❤️ by the Clebsch Gordan Coefficients community</sub>
 
